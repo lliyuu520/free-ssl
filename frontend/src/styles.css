@@ -1,0 +1,247 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #10261f;
+  background:
+    radial-gradient(circle at top left, rgba(13, 148, 136, 0.18), transparent 24%),
+    radial-gradient(circle at top right, rgba(202, 138, 4, 0.14), transparent 28%),
+    linear-gradient(160deg, #f7f2e8 0%, #eef3ef 50%, #f7f6f1 100%);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+a {
+  color: #0f766e;
+  text-decoration: none;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.app-shell__aside {
+  background: linear-gradient(180deg, #14352e 0%, #102b26 100%);
+  color: #f9f7f0;
+  padding: 28px 18px;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.app-shell__header {
+  display: flex;
+  align-items: center;
+  padding: 28px 32px 12px;
+  background: transparent;
+}
+
+.app-shell__header h2,
+.brand-block h1,
+.hero-panel h3,
+.card-header h3 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: 0.02em;
+}
+
+.app-shell__header-label,
+.page-eyebrow,
+.brand-block__eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #6b7f77;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+}
+
+.app-shell__main {
+  padding: 0 32px 32px;
+}
+
+.app-menu {
+  border-right: 0;
+  background: transparent;
+}
+
+.app-menu.el-menu {
+  background: transparent;
+}
+
+.app-menu .el-menu-item {
+  border-radius: 14px;
+  color: #d4dfdb;
+  margin-bottom: 8px;
+}
+
+.app-menu .el-menu-item.is-active {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.brand-block {
+  margin-bottom: 32px;
+}
+
+.brand-block p {
+  color: rgba(244, 240, 233, 0.72);
+}
+
+.page-stack {
+  display: grid;
+  gap: 20px;
+}
+
+.hero-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 24px 28px;
+  border-radius: 24px;
+  background: rgba(255, 252, 246, 0.76);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 18px 60px rgba(17, 44, 35, 0.08);
+  border: 1px solid rgba(16, 38, 31, 0.08);
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.summary-card {
+  padding: 18px 20px;
+  border-radius: 20px;
+  background: linear-gradient(180deg, rgba(255, 252, 246, 0.95), rgba(242, 248, 243, 0.9));
+  border: 1px solid rgba(16, 38, 31, 0.08);
+  box-shadow: 0 16px 40px rgba(17, 44, 35, 0.06);
+}
+
+.summary-card__title,
+.summary-card__hint {
+  display: block;
+}
+
+.summary-card__title {
+  color: #5f6f69;
+  margin-bottom: 8px;
+}
+
+.summary-card__value {
+  display: block;
+  font-size: 32px;
+  margin-bottom: 6px;
+}
+
+.summary-card__hint {
+  color: #7b8881;
+  font-size: 13px;
+}
+
+.card-header,
+.toolbar,
+.table-actions,
+.task-card__meta,
+.task-card__detail,
+.form-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.task-list {
+  display: grid;
+  gap: 12px;
+}
+
+.task-card {
+  padding: 16px;
+  border-radius: 18px;
+  background: #f8fbf8;
+  border: 1px solid rgba(16, 38, 31, 0.08);
+}
+
+.task-card__detail {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  color: #667771;
+  font-size: 13px;
+  margin: 8px 0;
+}
+
+.task-log {
+  margin: 0;
+  padding: 14px;
+  border-radius: 14px;
+  background: #f0f5f1;
+  color: #21352f;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 12px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.task-log--error {
+  background: #fff1f0;
+  color: #a61d24;
+}
+
+.certificate-form .form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 20px;
+}
+
+.span-2 {
+  grid-column: 1 / -1;
+}
+
+.form-actions {
+  justify-content: flex-start;
+  margin-top: 12px;
+}
+
+@media (max-width: 1100px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    flex-direction: column;
+  }
+
+  .app-shell__aside {
+    width: 100% !important;
+  }
+
+  .app-shell__main,
+  .app-shell__header {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .hero-panel,
+  .card-header,
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .certificate-form .form-grid,
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
